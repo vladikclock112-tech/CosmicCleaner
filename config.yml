@@ -1,0 +1,10 @@
+# Интервал очистки в секундах
+interval-seconds: 120
+
+# Удалять сферы опыта
+clear-experience-orbs: true
+
+# Сообщение в чат после каждой очистки
+messages:
+  enabled: true
+  cleanup: "<gradient:#9B5CFF:#55D9FF>✦ CosmicCleaner</gradient> <gray>»</gray> <white>Очистка завершена:</white> <red>%mobs% мобов</red>, <yellow>%items% предметов</yellow>, <aqua>%exp% сфер опыта</aqua>."

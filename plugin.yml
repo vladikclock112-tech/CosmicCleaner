@@ -1,0 +1,6 @@
+name: CosmicCleaner
+version: 1.1.0
+main: ru.cosmicfluff.cleaner.CosmicCleaner
+api-version: '1.21'
+author: CosmicFluff
+description: Очистка загруженных миров от враждебных мобов и дропа
